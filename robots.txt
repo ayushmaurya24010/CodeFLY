@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ayushmaurya24010.github.io/CodeFLY/sitemap.xml
